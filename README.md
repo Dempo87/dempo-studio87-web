@@ -1,0 +1,23 @@
+# Web de Dempo Studio87
+
+Web de la marca: **Apps que conectan personas**. Se publica sola en GitHub Pages cada vez que hay un cambio en `main`.
+
+## Añadir una app nueva
+Abre `index.html`, busca la lista `APPS` (al final, en el `<script>`) y copia un bloque:
+
+```js
+{ nombre: "Nueva app", inicial: "N", fondo: "#123456", color: "#FFFFFF",
+  estado: "soon", estadoTxt: "Próximamente en Google Play",
+  texto: "Descripción corta de la app.",
+  enlace: "", enlaceTxt: "" },
+```
+
+- `estado`: `live` (verde, disponible), `soon` (amarillo, próximamente) o `idea`.
+- `enlace`: dirección de la app o de su ficha en Google Play (vacío si aún no hay).
+
+## Archivos
+- `index.html`: la web completa.
+- `favicon.svg`: icono de la pestaña.
+- `marca/`: logotipos en SVG (icono, símbolo, horizontal a color, negativo, negro y blanco).
+
+Colores: azul #0F1C45 · amarillo #FFC41F · tipografía Poppins.

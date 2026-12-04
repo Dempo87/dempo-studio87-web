@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512"><title>Dempo Studio87 - icono reducido</title><rect width="512" height="512" rx="96" fill="#0F1C45"/><g transform="translate(70 56) scale(1.0)"><defs><mask id="mr" maskUnits="userSpaceOnUse" x="-20" y="-20" width="460" height="460">
+<rect x="-20" y="-20" width="460" height="460" fill="#fff"/><path d="M10 362 L128 262" stroke="#000" stroke-width="20" stroke-linecap="butt"/></mask></defs>
+<path d="M40 40 H205 A160 160 0 0 1 205 360 H40 Z M118 116 H200 A84 84 0 0 1 200 284 H118 Z" fill-rule="evenodd" fill="#FFFFFF" mask="url(#mr)"/>
+<path d="M146 146 L262 200 L146 254 Z" fill="#FFC41F" stroke="#FFC41F" stroke-width="16" stroke-linejoin="round"/>
+</g></svg>
