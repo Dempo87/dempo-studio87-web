@@ -19,6 +19,8 @@ Si añades páginas nuevas, añádelas también a `sitemap.xml`.
 
 ## Archivos
 - `index.html`: la web completa.
+- `aviso-legal.html`: aviso legal, privacidad y cookies (LSSI/RGPD). Al darse de alta como autónomo, añadir NIF y domicilio.
+- `fuentes/`: tipografía Poppins servida desde la propia web (sin conexiones a Google).
 - `favicon.svg`: icono de la pestaña.
 - `marca/`: logotipos en SVG (icono, símbolo, horizontal a color, negativo, negro y blanco).
 
