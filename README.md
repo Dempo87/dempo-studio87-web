@@ -15,6 +15,8 @@ Abre `index.html`, busca la lista `APPS` (al final, en el `<script>`) y copia un
 - `estado`: `live` (verde, disponible), `soon` (amarillo, próximamente) o `idea`.
 - `enlace`: dirección de la app o de su ficha en Google Play (vacío si aún no hay).
 
+Si añades páginas nuevas, añádelas también a `sitemap.xml`.
+
 ## Archivos
 - `index.html`: la web completa.
 - `favicon.svg`: icono de la pestaña.
