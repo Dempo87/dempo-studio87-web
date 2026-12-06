@@ -13,6 +13,7 @@ Abre `index.html`, busca la lista `APPS` (al final, en el `<script>`) y copia un
 ```
 
 - `estado`: `live` (verde, disponible), `soon` (amarillo, próximamente) o `idea`.
+- `pagina`: página propia de la app en esta web (por ejemplo `clubsorteo.html`), opcional.
 - `enlace`: dirección de la app o de su ficha en Google Play (vacío si aún no hay).
 
 Si añades páginas nuevas, añádelas también a `sitemap.xml`.
