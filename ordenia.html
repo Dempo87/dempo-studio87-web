@@ -79,6 +79,11 @@ a{color:inherit}
 .shots figure{margin:0;flex:0 0 min(62vw,240px);scroll-snap-align:start}
 .shots img{display:block;width:100%;height:auto;border-radius:22px;border:1px solid var(--line);box-shadow:0 10px 28px #0f1c4526}
 .shots figcaption{font-size:13px;color:var(--soft);margin-top:8px;text-align:center}
+.vid{margin:38px 0 8px}
+.vid video{display:block;width:100%;height:auto;border-radius:22px;border:1px solid var(--line);background:#0F1C45;box-shadow:0 10px 28px #0f1c4526}
+.vid.v{max-width:340px}.vid.h{max-width:760px}
+.vid p,.idn p{font-size:13px;color:var(--soft);margin:8px 0 0}
+.idn{margin:38px 0 8px}.idn img{display:block;width:100%;height:auto;border-radius:20px;border:1px solid var(--line)}
 .small{color:var(--soft);font-size:14px;margin-top:26px}
 </style>
 <main class="band"><article class="ap">
@@ -93,6 +98,12 @@ a{color:inherit}
     <div><h3>Privada por diseño</h3><p>Tus archivos nunca salen del dispositivo. Las estadísticas anónimas solo se envían si das permiso.</p></div>
     <div><h3>Gratis de verdad</h3><p>Lo básico es gratis y sin límites. Ordenia Pro es un pago único, sin suscripción.</p></div>
   </div>
+  <section class="vid v" aria-label="Así se ve Ordenia"><h2 style="font-size:24px;margin-bottom:14px">Así se ve Ordenia</h2>
+  <video controls playsinline preload="none" poster="capturas/ordenia-video.webp" width="720" height="1280"><source src="videos/ordenia.mp4" type="video/mp4">Tu navegador no puede reproducir este vídeo.</video>
+  <p>Vídeo de presentación con pantallas de ejemplo.</p></section>
+  <section class="idn" aria-label="Identidad de marca"><h2 style="font-size:24px;margin-bottom:14px">Identidad de marca</h2>
+  <img src="capturas/ordenia-identidad.webp" width="1400" height="933" loading="lazy" alt="Guía de identidad de Ordenia: colores (azul #1F5FAD, ámbar, verde y coral), tipografía Poppins, usos correctos e incorrectos del logo, tono de comunicación, eslóganes y valores.">
+  <p>Guía de identidad de Ordenia: colores, tipografía, usos del logo, tono y eslóganes.</p></section>
   <p class="small">Ordenia es una app de Dempo Studio87. Contacto: dempostudio87@gmail.com.</p>
 </article></main>
 <style>
