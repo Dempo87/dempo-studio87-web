@@ -75,8 +75,8 @@ a{color:inherit}
 .b2{border:2px solid #ffffff55;color:#fff}
 .hero .bar{position:absolute;z-index:0;height:clamp(40px,5vw,70px);width:60vw;background:var(--y);border-radius:999px;transform:rotate(-38deg);opacity:.95}
 .phone{width:min(300px,78%);margin:0 auto;aspect-ratio:9/18.5;background:#0A1433;border-radius:42px;padding:14px;box-shadow:0 30px 60px #00000066,inset 0 0 0 2px #ffffff22;position:relative;z-index:1}
-.screen{height:100%;border-radius:30px;background:linear-gradient(160deg,#1E3270,#101C46);padding:44px 18px 18px;display:grid;grid-template-columns:repeat(3,1fr);grid-auto-rows:min-content;gap:18px 12px}
-.screen .app{display:grid;justify-items:center;gap:6px;font-size:11px;color:#E6EAF6;text-align:center}
+.screen{height:100%;border-radius:30px;background:linear-gradient(160deg,#1E3270,#101C46);padding:44px 18px 18px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:min-content;gap:18px 12px}
+.screen .app{display:grid;grid-template-columns:minmax(0,1fr);justify-items:center;gap:6px;font-size:11px;color:#E6EAF6;text-align:center}
 .screen .ic{width:100%;aspect-ratio:1;border-radius:22%;display:grid;place-items:center;font-weight:700;font-size:20px;box-shadow:0 6px 14px #0006}
 .screen .ic svg{width:72%;height:auto}
 .screen .new{border:2px dashed #ffffff55;color:#ffffffaa;box-shadow:none;background:transparent}
@@ -205,12 +205,20 @@ footer a{text-decoration:none}footer a:hover{text-decoration:underline}
 const APPS = [
   { nombre: "ClubSorteo", inicial: "C", fondo: "#7A1F2B", color: "#F2C14E",
     estado: "live", estadoTxt: "Web disponible",
-    texto: "Sorteos verificables en directo, ligas y torneos para clubes, asociaciones y grupos de amigos.",
+    texto: "Sorteos verificables en directo, ligas y torneos para clubes, asociaciones y grupos de amigos. Ahora también con gimnasio, rutas y reservas.",
     enlace: "https://clubsorteo.pages.dev", enlaceTxt: "Abrir ClubSorteo", pagina: "clubsorteo.html" },
   { nombre: "Mundo Peque", inicial: "M", fondo: "#FF8A3D", color: "#FFFFFF",
-    estado: "soon", estadoTxt: "Próximamente en Google Play",
-    texto: "Juego educativo para los más pequeños: dibujar, vestir personajes y aprender jugando con su voz.",
+    estado: "live", estadoTxt: "Disponible en Google Play",
+    texto: "Juego educativo para los más pequeños: más de 100 juegos, mundo de aventuras y mascota propia, en español e inglés.",
     enlace: "https://play.google.com/store/apps/details?id=com.dempo87.mundopeque", enlaceTxt: "Ver en Google Play", pagina: "mundo-peque.html" },
+  { nombre: "Club Grana", icono: "capturas/club-grana-icono.webp",
+    estado: "soon", estadoTxt: "Próximamente",
+    texto: "Tu peña en tu bolsillo: socios, eventos, cartera, asambleas y comunidad.",
+    enlace: "", enlaceTxt: "", pagina: "club-grana.html" },
+  { nombre: "Camalápiz", icono: "capturas/camalapiz-icono.webp",
+    estado: "soon", estadoTxt: "En desarrollo (Windows y Android)",
+    texto: "Dibujar, colorear, aprender a ilustrar y escribir a máquina, de 4 a 10 años.",
+    enlace: "", enlaceTxt: "", pagina: "camalapiz.html" },
   { nombre: "Ordenia", inicial: "O", fondo: "#1F5FAD", color: "#FFFFFF",
     estado: "soon", estadoTxt: "Próximamente (Android y Windows)",
     texto: "Organiza, renombra y comprime fotos, vídeos y documentos por su fecha real. Todo en tu dispositivo, sin anuncios.",
@@ -232,12 +240,16 @@ const LOGO_SYM = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 420">
 <path d="M146 146 L262 200 L146 254 Z" fill="#FFC41F" stroke="#FFC41F" stroke-width="16" stroke-linejoin="round"/>
 <path d="M234.65 279.65Q234.65 271.55 238.85000000000002 264.875Q243.05 258.2 251.6 254.225Q260.15 250.25 272.6 250.25Q285.05 250.25 293.525 254.225Q302.0 258.2 306.2 264.875Q310.4 271.55 310.4 279.65Q310.4 287.75 306.575 293.75Q302.75 299.75 296.3 303.2Q304.4 307.1 308.75 313.925Q313.1 320.75 313.1 329.9Q313.1 340.55 307.70000000000005 348.275Q302.3 356.0 293.07500000000005 360.05Q283.85 364.1 272.6 364.1Q261.35 364.1 252.125 360.05Q242.9 356.0 237.5 348.275Q232.1 340.55 232.1 329.9Q232.1 320.6 236.45 313.775Q240.8 306.95 248.75 303.2Q234.65 295.7 234.65 279.65ZM272.6 270.65Q266.75 270.65 263.225 274.1Q259.7 277.55 259.7 283.7Q259.7 289.55 263.29999999999995 292.925Q266.9 296.3 272.6 296.3Q278.3 296.3 281.9 292.85Q285.5 289.4 285.5 283.55Q285.5 277.4 281.975 274.025Q278.45 270.65 272.6 270.65ZM256.85 328.7Q256.85 335.0 261.125 339.05Q265.4 343.1 272.6 343.1Q279.8 343.1 283.925 339.05Q288.05 335.0 288.05 328.7Q288.05 322.1 283.775 318.20000000000005Q279.5 314.3 272.6 314.3Q265.55 314.3 261.20000000000005 318.125Q256.85 321.95 256.85 328.7ZM391.84999999999997 271.7 354.2 362.0H327.95L366.05 274.55H319.4V252.65H391.84999999999997Z" fill="#FFC41F"/></svg>`;
 
+const icono = a => a.icono
+  ? `<img class="ic" src="${esc(a.icono)}" alt="" style="object-fit:cover">`
+  : `<div class="ic" style="background:${esc(a.fondo)};color:${esc(a.color)}">${esc(a.inicial)}</div>`;
+
 document.getElementById("services").innerHTML = SERVICES.map(([t, d, ic]) =>
   `<article class="svc"><div class="i"><svg viewBox="0 0 24 24" aria-hidden="true">${ic}</svg></div><h3>${esc(t)}</h3><p>${esc(d)}</p></article>`).join("");
 
 document.getElementById("applist").innerHTML = APPS.map(a => `
   <article class="appc">
-    <div class="hd"><div class="ic" style="background:${esc(a.fondo)};color:${esc(a.color)}">${esc(a.inicial)}</div>
+    <div class="hd">${icono(a)}
       <div><h3>${esc(a.nombre)}</h3><span class="tag t-${esc(a.estado)}">${esc(a.estadoTxt)}</span></div></div>
     <p>${esc(a.texto)}</p>
     <div style="margin-top:auto;display:flex;flex-wrap:wrap;gap:4px 18px">${a.pagina ? `<a class="lnk" href="${esc(a.pagina)}">Más información →</a>` : ""}${a.enlace ? `<a class="lnk" href="${esc(a.enlace)}" target="_blank" rel="noopener">${esc(a.enlaceTxt)} →</a>` : ""}</div>
@@ -251,7 +263,7 @@ document.getElementById("applist").innerHTML = APPS.map(a => `
 
 document.getElementById("screen").innerHTML =
   `<div class="app" style="animation-delay:.05s"><div class="ic" style="background:#0F1C45">${LOGO_SYM}</div>Dempo</div>` +
-  APPS.map((a, i) => `<div class="app" style="animation-delay:${.15 + i * .1}s"><div class="ic" style="background:${esc(a.fondo)};color:${esc(a.color)}">${esc(a.inicial)}</div>${esc(a.nombre)}</div>`).join("") +
+  APPS.map((a, i) => `<div class="app" style="animation-delay:${.15 + i * .1}s">${icono(a)}${esc(a.nombre)}</div>`).join("") +
   `<div class="app" style="animation-delay:${.15 + APPS.length * .1}s"><div class="ic new">+</div>Pronto</div>`;
 
 document.getElementById("foot").innerHTML = FOOT.map(([t, h]) => `<a href="${h}">${esc(t)}</a>`).join("");
